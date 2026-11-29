@@ -11,5 +11,6 @@ module top_module (
             q<=8'h34;
         else
             q<=d;  
+    end
 
 endmodule
